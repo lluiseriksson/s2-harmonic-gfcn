@@ -15,7 +15,7 @@
   \put(0.36in,-0.5\paperheight){%
     \rotatebox[origin=c]{90}{%
       \color[HTML]{4a4a4a}\sffamily\bfseries\fontsize{16.5pt}{18pt}\selectfont
-      AIRR.SCIENCE\ \textbar\ ARR-2026-JFYMDP12W4B1WVYY\ \textbar\ v1\ \textbar\ 2026-12-09%
+      AIRR.SCIENCE\ \textbar\ ARR-2026-5EM298P9SY8Q69BV\ \textbar\ v1\ \textbar\ 2026-12-09%
     }%
   }%
 }
@@ -48,7 +48,7 @@
 \begin{abstract}
 Let $\mperp$ denote the supremum of normalized surface measures $\sigma(A)$ of Lebesgue-measurable subsets $A \subseteq S^2$ containing no orthonormal basis of $\R^3$. Beyond the elementary averaging bound $\mperp \le 2/3$, the only previously known upper bound is $\mperp \le 7/11 \approx 0.636364$, recently established by Czifra, D\'ucz, Madarasi, Varga, and Zs\'amboki (2026) via the geometric fractional chromatic number (GFCN) of a 15-ray projective probe $X_{15}$, while the Williams--Constantin scalloped belt gives the conjectured optimal lower bound $\mperp \ge 1 - 1/\sqrt{2} + (\sqrt{2}\log 2)/\pi \approx 0.604919$.
 
-We unify finite-probe congruence duality on $\RP$ with even spherical-harmonic (Legendre $P_{2k}$) Parseval positivity into a single quadratic-to-linear dual framework, \emph{Spherical-Harmonic GFCN Duality}. Exploiting antipodal symmetry to eliminate all odd harmonics, exact rational even-Legendre evaluations $Q_k(c) = P_{2k}(\sqrt{c}) \in \Q$ on integer rays, and a self-contained four-line second-order Bernoulli tail bound $|P_{2k}(t)| \le (1 + \alpha/2)(1 + \alpha)^{-3/2}$ for $\alpha = \frac{k}{2}(1-t^2)$ requiring zero transcendental constants, we prove:
+We unify finite-probe congruence duality on $\RP$ with even spherical-harmonic (Legendre $P_{2k}$) Parseval positivity into a single quadratic-to-linear dual framework, \emph{Spherical-Harmonic GFCN Duality}. Exploiting antipodal symmetry to eliminate all odd harmonics, exact rational even-Legendre evaluations $Q_k(c) = P_{2k}(\sqrt{c}) \in \Q$ on integer rays, and a self-contained four-line second-order Bernoulli tail bound $|P_{2k}(t)| \le (1 + \alpha/2)(1 + \alpha)^{-3/2}$ for $\alpha = \frac{k}{2}(1-t^2)$ requiring no transcendental constants in the verification inequalities, we prove:
 \[
   \mperp \le \frac{3\,943}{6\,250} = 0.63088 < \frac{7}{11},
 \]
@@ -58,7 +58,7 @@ using a $D_4$-symmetric 25-ray integer probe $X_{25} \subset \{-2,-1,0,1,2\}^3$ 
 \medskip
 \noindent\textbf{Keywords:} orthonormal basis avoidance, spherical harmonics, Legendre polynomials, geometric fractional chromatic number, Kochen--Specker configurations, formal verification (Lean~4).\\
 \noindent\textbf{MSC 2020:} 52C10, 42C10, 05C72, 90C05, 68V20.\\
-\noindent\textbf{Artifact \& Code:} \url{https://github.com/lluiseriksson/s2-harmonic-gfcn} (MIT license, tag \texttt{v1.0.0}; AIRR ID \texttt{ARR-2026-JFYMDP12W4B1WVYY}).
+\noindent\textbf{Artifact \& Code:} \url{https://github.com/lluiseriksson/s2-harmonic-gfcn} (MIT license, tag \texttt{v1.0.1}; AIRR ID \texttt{ARR-2026-5EM298P9SY8Q69BV}).
 
 \section{Introduction and Main Results}
 
@@ -205,7 +205,7 @@ Adding $K d$ to both sides yields $(K - a)d + (a + W)d^2 \le B$. When $a + W > 0
 \end{proof}
 
 \begin{remark}[Multi-Probe Complexity and Higher-Dimensional Generalization]
-Whereas classical GFCN~\cite{CDMVZ2026} requires taking the union $X^{(1)} \cup X^{(2)}$ (multiplicative mask blowup $|\mathcal{M}(X^{(1)} \cup X^{(2)})| \sim |\mathcal{M}(X^{(1)})| \cdot |\mathcal{M}(X^{(2)})|$), Theorem~\ref{thm:duality} couples incompatible symmetry groups (such as $D_4$, $D_6$, $O$, and icosahedral $I$) through the shared harmonic spectrum at purely additive complexity $\sum_r |\mathcal{M}(X^{(r)})|$. Moreover, by the zonal spherical-harmonic addition theorem and Schoenberg's characterization on $S^{n-1}$~\cite{Schoenberg1942}, the proof of Proposition~\ref{prop:parseval} and Theorem~\ref{thm:duality} extends verbatim to $S^{n-1}$ ($n \ge 3$) upon replacing $P_{2k}(t)$ by the normalized even Gegenbauer polynomials $C_{2k}^{((n-2)/2)}(t) / C_{2k}^{((n-2)/2)}(1)$.
+Whereas classical GFCN~\cite{CDMVZ2026} requires taking the union $X^{(1)} \cup X^{(2)}$ (multiplicative mask blowup $|\mathcal{M}(X^{(1)} \cup X^{(2)})| \sim |\mathcal{M}(X^{(1)})| \cdot |\mathcal{M}(X^{(2)})|$), Theorem~\ref{thm:duality} couples incompatible symmetry groups (such as $D_4$, $D_6$, $O$, and icosahedral $I$) through the shared harmonic spectrum at purely additive complexity $\sum_r |\mathcal{M}(X^{(r)})|$. Moreover, by the zonal spherical-harmonic addition theorem and Schoenberg's characterization on $S^{n-1}$~\cite{Schoenberg1942}, the duality framework of Proposition~\ref{prop:parseval} and Theorem~\ref{thm:duality} extends directly to $S^{n-1}$ ($n \ge 3$) upon replacing $P_{2k}(t)$ by the normalized even Gegenbauer polynomials $C_{2k}^{((n-2)/2)}(t) / C_{2k}^{((n-2)/2)}(1)$ (with an analogous infinite-tail estimate derived from the corresponding Gegenbauer integral representation).
 \end{remark}
 
 \section{Elementary Rational Tail Bound and Even-Legendre Recurrence}

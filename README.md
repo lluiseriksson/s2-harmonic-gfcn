@@ -1,12 +1,12 @@
 # Spherical-Harmonic Fractional Chromatic Duality for Orthonormal-Basis-Avoiding Sets on $S^2$
 
-[![AIRR Record](https://img.shields.io/badge/AIRR-ARR--2026--JFYMDP12W4B1WVYY-blue)](https://airr.science/papers/ARR-2026-JFYMDP12W4B1WVYY/)
+[![AIRR Record](https://img.shields.io/badge/AIRR-ARR--2026--5EM298P9SY8Q69BV-blue)](https://airr.science/papers/ARR-2026-5EM298P9SY8Q69BV/)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-green.svg)](LICENSE)
 [![Manuscript: CC-BY-4.0](https://img.shields.io/badge/Manuscript-CC--BY--4.0-lightgrey.svg)](paper/main.pdf)
 
 Official verification artifact, exact rational dual certificates, zero-float Python/C verifier, and standalone Lean 4.36.0 formalization for:
 
-> **Lluis Eriksson**, *Spherical-Harmonic Fractional Chromatic Duality for Orthonormal-Basis-Avoiding Sets on $S^2$* (2026), AIRR Sovereign Record [`ARR-2026-JFYMDP12W4B1WVYY`](https://airr.science/papers/ARR-2026-JFYMDP12W4B1WVYY/).
+> **Lluis Eriksson**, *Spherical-Harmonic Fractional Chromatic Duality for Orthonormal-Basis-Avoiding Sets on $S^2$* (2026), AIRR Sovereign Record [`ARR-2026-5EM298P9SY8Q69BV`](https://airr.science/papers/ARR-2026-5EM298P9SY8Q69BV/).
 
 ## Main Results
 
@@ -61,7 +61,7 @@ For full transparency:
   title        = {Spherical-Harmonic Fractional Chromatic Duality for Orthonormal-Basis-Avoiding Sets on $S^2$},
   year         = {2026},
   month        = dec,
-  howpublished = {AIRR.SCIENCE Record ARR-2026-JFYMDP12W4B1WVYY},
-  url          = {https://airr.science/papers/ARR-2026-JFYMDP12W4B1WVYY/}
+  howpublished = {AIRR.SCIENCE Record ARR-2026-5EM298P9SY8Q69BV},
+  url          = {https://airr.science/papers/ARR-2026-5EM298P9SY8Q69BV/}
 }
 ```
