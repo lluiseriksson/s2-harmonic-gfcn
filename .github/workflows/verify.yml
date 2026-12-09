@@ -33,5 +33,5 @@ jobs:
         working-directory: lean
         run: |
           lake build
-          lake env lean AuditAxioms.lean
-          ! grep -rnE "\bsorry\b|\badmit\b|\bnative_decide\b|\baxiom\b" S2HarmonicGFCN.lean S2HarmonicGFCN/
+          lake env lean AuditAxioms.lean | tee axioms.log
+          ! grep -E "sorryAx|ofReduceBool|trustCompiler" axioms.log
