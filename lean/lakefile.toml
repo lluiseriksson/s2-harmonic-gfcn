@@ -1,0 +1,6 @@
+name = "S2HarmonicGFCN"
+version = "0.1.0"
+defaultTargets = ["S2HarmonicGFCN"]
+
+[[lean_lib]]
+name = "S2HarmonicGFCN"

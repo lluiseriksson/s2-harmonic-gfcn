@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+scripts/verify_raw_masks
+scripts/verify_raw_masks.exe
+lean/.lake/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/opus_assess*.json

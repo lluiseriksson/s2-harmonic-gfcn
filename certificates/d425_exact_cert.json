@@ -1,0 +1,1934 @@
+{
+  "probe_name": "D4-25",
+  "rays": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      -1
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      -2,
+      -1
+    ],
+    [
+      1,
+      -2,
+      0
+    ],
+    [
+      1,
+      -2,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      0
+    ],
+    [
+      1,
+      -1,
+      1
+    ],
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      -1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      -1
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      1,
+      2,
+      1
+    ],
+    [
+      2,
+      -1,
+      -1
+    ],
+    [
+      2,
+      -1,
+      0
+    ],
+    [
+      2,
+      -1,
+      1
+    ],
+    [
+      2,
+      1,
+      -1
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      1
+    ]
+  ],
+  "orthonormal_bases": [
+    [
+      0,
+      2,
+      11
+    ],
+    [
+      0,
+      5,
+      23
+    ],
+    [
+      0,
+      8,
+      14
+    ],
+    [
+      0,
+      17,
+      20
+    ],
+    [
+      1,
+      3,
+      11
+    ],
+    [
+      1,
+      7,
+      24
+    ],
+    [
+      1,
+      15,
+      19
+    ],
+    [
+      2,
+      10,
+      12
+    ],
+    [
+      3,
+      9,
+      22
+    ],
+    [
+      3,
+      13,
+      21
+    ],
+    [
+      4,
+      12,
+      13
+    ],
+    [
+      6,
+      10,
+      15
+    ],
+    [
+      7,
+      12,
+      16
+    ],
+    [
+      9,
+      10,
+      18
+    ]
+  ],
+  "group_D4_perms": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      18,
+      17,
+      16,
+      15,
+      14,
+      13,
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      24,
+      23,
+      22,
+      21,
+      20,
+      19
+    ],
+    [
+      0,
+      3,
+      2,
+      1,
+      16,
+      17,
+      18,
+      13,
+      14,
+      15,
+      10,
+      11,
+      12,
+      7,
+      8,
+      9,
+      4,
+      5,
+      6,
+      22,
+      23,
+      24,
+      19,
+      20,
+      21
+    ],
+    [
+      0,
+      3,
+      2,
+      1,
+      6,
+      5,
+      4,
+      9,
+      8,
+      7,
+      12,
+      11,
+      10,
+      15,
+      14,
+      13,
+      18,
+      17,
+      16,
+      21,
+      20,
+      19,
+      24,
+      23,
+      22
+    ],
+    [
+      0,
+      12,
+      11,
+      10,
+      19,
+      20,
+      21,
+      7,
+      8,
+      9,
+      3,
+      2,
+      1,
+      15,
+      14,
+      13,
+      24,
+      23,
+      22,
+      4,
+      5,
+      6,
+      18,
+      17,
+      16
+    ],
+    [
+      0,
+      10,
+      11,
+      12,
+      24,
+      23,
+      22,
+      15,
+      14,
+      13,
+      3,
+      2,
+      1,
+      7,
+      8,
+      9,
+      19,
+      20,
+      21,
+      18,
+      17,
+      16,
+      4,
+      5,
+      6
+    ],
+    [
+      0,
+      12,
+      11,
+      10,
+      22,
+      23,
+      24,
+      13,
+      14,
+      15,
+      1,
+      2,
+      3,
+      9,
+      8,
+      7,
+      21,
+      20,
+      19,
+      16,
+      17,
+      18,
+      6,
+      5,
+      4
+    ],
+    [
+      0,
+      10,
+      11,
+      12,
+      21,
+      20,
+      19,
+      9,
+      8,
+      7,
+      1,
+      2,
+      3,
+      13,
+      14,
+      15,
+      22,
+      23,
+      24,
+      6,
+      5,
+      4,
+      16,
+      17,
+      18
+    ]
+  ],
+  "M_orbits": 961553,
+  "K0_exact_tail": 1160,
+  "K_int": 26219272,
+  "a_int": 4540000,
+  "B_int": 32074972,
+  "c2_list": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      36
+    ],
+    [
+      1,
+      15
+    ],
+    [
+      1,
+      12
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      3,
+      10
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      9,
+      25
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      8,
+      15
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      16,
+      25
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      25,
+      36
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      10
+    ]
+  ],
+  "W_int": [
+    19835104,
+    -5635424,
+    2710000,
+    12379224,
+    3731672,
+    -12722720,
+    10134560,
+    -2097848,
+    6446480,
+    -2272504,
+    7250392,
+    -5158624,
+    207064,
+    -11424232,
+    6092208,
+    -1086976,
+    5635424,
+    -10344984,
+    -1419200,
+    1029272,
+    9021496,
+    2480424,
+    2043360,
+    1874496,
+    -2024400,
+    5000888
+  ],
+  "terms": [
+    {
+      "mask": 1,
+      "coeff": 189298,
+      "kind": "pt"
+    },
+    {
+      "mask": 2,
+      "coeff": 547228,
+      "kind": "pt"
+    },
+    {
+      "mask": 4,
+      "coeff": -168571,
+      "kind": "pt"
+    },
+    {
+      "mask": 16,
+      "coeff": -943673,
+      "kind": "pt"
+    },
+    {
+      "mask": 32,
+      "coeff": 1894501,
+      "kind": "pt"
+    },
+    {
+      "mask": 128,
+      "coeff": 2971038,
+      "kind": "pt"
+    },
+    {
+      "mask": 256,
+      "coeff": -1212412,
+      "kind": "pt"
+    },
+    {
+      "mask": 5,
+      "coeff": 2479388,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 33,
+      "coeff": -138030,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 5,
+      "coeff": 138030,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 257,
+      "coeff": -213045,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 5,
+      "coeff": 213045,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 10,
+      "coeff": -185472,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 5,
+      "coeff": 185472,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 130,
+      "coeff": 793658,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 5,
+      "coeff": -793658,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 2050,
+      "coeff": 194166,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 5,
+      "coeff": -194166,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 524290,
+      "coeff": 2323227,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 5,
+      "coeff": -2323227,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 2052,
+      "coeff": 1162285,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 5,
+      "coeff": -1162285,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 8208,
+      "coeff": 810927,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 5,
+      "coeff": -810927,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 8388624,
+      "coeff": -3173736,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 5,
+      "coeff": 3173736,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 8388640,
+      "coeff": 822112,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 5,
+      "coeff": -822112,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 16512,
+      "coeff": 905577,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 5,
+      "coeff": -905577,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 16640,
+      "coeff": -476173,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 5,
+      "coeff": 476173,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 4194320,
+      "coeff": -704428,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 8224,
+      "coeff": 338750,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 18,
+      "coeff": 1547403,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 16400,
+      "coeff": 1542545,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 18,
+      "coeff": -1542545,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 1048578,
+      "coeff": 466459,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 16416,
+      "coeff": 1895638,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 1048578,
+      "coeff": -1895638,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 65552,
+      "coeff": -1590340,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 640,
+      "coeff": -1145257,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 65552,
+      "coeff": 1145257,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 8320,
+      "coeff": -530083,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 65552,
+      "coeff": 530083,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 17,
+      "coeff": 1266820,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 524292,
+      "coeff": -724203,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 17,
+      "coeff": 724203,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 1048580,
+      "coeff": -262231,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 528,
+      "coeff": 805810,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 32784,
+      "coeff": 679946,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 528,
+      "coeff": -679946,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 258,
+      "coeff": -284063,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 1026,
+      "coeff": -1448718,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 258,
+      "coeff": 1448718,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 2097168,
+      "coeff": -1197479,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 258,
+      "coeff": 1197479,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 131088,
+      "coeff": 906299,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 129,
+      "coeff": -644828,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 2097154,
+      "coeff": 639475,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 129,
+      "coeff": -639475,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 132,
+      "coeff": -1402125,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 129,
+      "coeff": 1402125,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 131104,
+      "coeff": 25883,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 34,
+      "coeff": -1428029,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 80,
+      "coeff": 761526,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 262160,
+      "coeff": 14970,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 80,
+      "coeff": -14970,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 3,
+      "coeff": -135872,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 6,
+      "coeff": 568995,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 3,
+      "coeff": -568995,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 260,
+      "coeff": -282543,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 3,
+      "coeff": 282543,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 1048592,
+      "coeff": 704428,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 160,
+      "coeff": -1293123,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 1048608,
+      "coeff": -177400,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 514,
+      "coeff": 128659,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 20,
+      "coeff": 962846,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 514,
+      "coeff": -962846,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 384,
+      "coeff": -3015660,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 514,
+      "coeff": 3015660,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 524304,
+      "coeff": 1127687,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 66,
+      "coeff": 310053,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 272,
+      "coeff": 669850,
+      "kind": "pair_diff+"
+    },
+    {
+      "mask": 66,
+      "coeff": -669850,
+      "kind": "pair_diff-"
+    },
+    {
+      "mask": 36,
+      "coeff": 255420,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 48,
+      "coeff": 234312,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 144,
+      "coeff": -253050,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 288,
+      "coeff": 625111,
+      "kind": "pair_rep"
+    },
+    {
+      "mask": 11,
+      "coeff": 140173,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 7,
+      "coeff": -140173,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 14,
+      "coeff": 69521,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 7,
+      "coeff": -69521,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2308,
+      "coeff": -8450,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 7,
+      "coeff": 8450,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16644,
+      "coeff": -83800,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 7,
+      "coeff": 83800,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 4194564,
+      "coeff": -493837,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 19,
+      "coeff": 493837,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 524548,
+      "coeff": -40091,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 67,
+      "coeff": 40091,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 134,
+      "coeff": -183668,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 131,
+      "coeff": 183668,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16516,
+      "coeff": -295828,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 131,
+      "coeff": 295828,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 1030,
+      "coeff": -533241,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 259,
+      "coeff": 533241,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2306,
+      "coeff": 679524,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 259,
+      "coeff": -679524,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 518,
+      "coeff": 153307,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 515,
+      "coeff": -153307,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 388,
+      "coeff": 294671,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 515,
+      "coeff": -294671,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 262,
+      "coeff": -767162,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 1027,
+      "coeff": 767162,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 261,
+      "coeff": 1116599,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 2051,
+      "coeff": -1116599,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2054,
+      "coeff": -1251992,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 2051,
+      "coeff": 1251992,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 524294,
+      "coeff": 471649,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 524291,
+      "coeff": -471649,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2097158,
+      "coeff": 1136213,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 2097155,
+      "coeff": -1136213,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2068,
+      "coeff": -432200,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 21,
+      "coeff": 432200,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2180,
+      "coeff": -616120,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 133,
+      "coeff": 616120,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 4718596,
+      "coeff": 636212,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 81,
+      "coeff": -636212,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 524420,
+      "coeff": -212811,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 145,
+      "coeff": 212811,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2114,
+      "coeff": 572046,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 273,
+      "coeff": -572046,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 4194436,
+      "coeff": 634087,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 529,
+      "coeff": -634087,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16777348,
+      "coeff": 294880,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 8209,
+      "coeff": -294880,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2066,
+      "coeff": 507604,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 16401,
+      "coeff": -507604,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2097284,
+      "coeff": 159034,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 32785,
+      "coeff": -159034,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 17301508,
+      "coeff": -1136,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 65553,
+      "coeff": 1136,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2621444,
+      "coeff": 102940,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 262161,
+      "coeff": -102940,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2562,
+      "coeff": 1395791,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 385,
+      "coeff": -1395791,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 4194818,
+      "coeff": -1107525,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 385,
+      "coeff": 1107525,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2099202,
+      "coeff": -302996,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 385,
+      "coeff": 302996,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 8212,
+      "coeff": -1132304,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 385,
+      "coeff": 1132304,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 6291458,
+      "coeff": -160713,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 641,
+      "coeff": 160713,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 8324,
+      "coeff": 55859,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 641,
+      "coeff": -55859,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 644,
+      "coeff": 833320,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 8321,
+      "coeff": -833320,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 32900,
+      "coeff": -324001,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 8321,
+      "coeff": 324001,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 524298,
+      "coeff": -65294,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 16513,
+      "coeff": 65294,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2178,
+      "coeff": 320668,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 16513,
+      "coeff": -320668,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16404,
+      "coeff": -158294,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 22,
+      "coeff": 158294,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 276,
+      "coeff": 502827,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 70,
+      "coeff": -502827,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16656,
+      "coeff": -236911,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 26,
+      "coeff": 236911,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 526338,
+      "coeff": -1370068,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 138,
+      "coeff": 1370068,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16768,
+      "coeff": 1335558,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 138,
+      "coeff": -1335558,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 1034,
+      "coeff": 260401,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 266,
+      "coeff": -260401,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16642,
+      "coeff": -288046,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 266,
+      "coeff": 288046,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 262416,
+      "coeff": 471201,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 82,
+      "coeff": -471201,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16528,
+      "coeff": 387142,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 146,
+      "coeff": -387142,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16450,
+      "coeff": 259646,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 274,
+      "coeff": -259646,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 49168,
+      "coeff": 694576,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 530,
+      "coeff": -694576,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 4194562,
+      "coeff": -315032,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 1042,
+      "coeff": 315032,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16777474,
+      "coeff": -1241329,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 4114,
+      "coeff": 1241329,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 24592,
+      "coeff": -263816,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 8210,
+      "coeff": 263816,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16912,
+      "coeff": -607758,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 32786,
+      "coeff": 607758,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 65808,
+      "coeff": -643540,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 65554,
+      "coeff": 643540,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16464,
+      "coeff": 132184,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 262162,
+      "coeff": -132184,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16418,
+      "coeff": -853806,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 4130,
+      "coeff": 853806,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 33040,
+      "coeff": 46656,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 194,
+      "coeff": -46656,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2097424,
+      "coeff": 255080,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 322,
+      "coeff": -255080,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 400,
+      "coeff": 360934,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 578,
+      "coeff": -360934,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 524354,
+      "coeff": -895467,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 1090,
+      "coeff": 895467,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 524546,
+      "coeff": -396618,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 1090,
+      "coeff": 396618,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2097410,
+      "coeff": -135214,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 4162,
+      "coeff": 135214,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 784,
+      "coeff": 325742,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 8258,
+      "coeff": -325742,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 8464,
+      "coeff": -181291,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 32834,
+      "coeff": 181291,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 336,
+      "coeff": 113572,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 65602,
+      "coeff": -113572,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 8388880,
+      "coeff": -1085762,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 8388674,
+      "coeff": 1085762,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 1154,
+      "coeff": 186311,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 386,
+      "coeff": -186311,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 8450,
+      "coeff": 138,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 386,
+      "coeff": -138,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 8322,
+      "coeff": -1017605,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 642,
+      "coeff": 1017605,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 8576,
+      "coeff": 43859,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 642,
+      "coeff": -43859,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16514,
+      "coeff": -896018,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 4226,
+      "coeff": 896018,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 2105360,
+      "coeff": 1183116,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 4226,
+      "coeff": -1183116,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 17301506,
+      "coeff": -432816,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 32898,
+      "coeff": 432816,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 17024,
+      "coeff": -5715,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 32898,
+      "coeff": 5715,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16544,
+      "coeff": -1558685,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 1048706,
+      "coeff": 1558685,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 4194434,
+      "coeff": 96008,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 2097282,
+      "coeff": -96008,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 4610,
+      "coeff": -597676,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 770,
+      "coeff": 597676,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 65556,
+      "coeff": 92917,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 8706,
+      "coeff": -92917,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 896,
+      "coeff": 238706,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 8706,
+      "coeff": -238706,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16777730,
+      "coeff": -269330,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 524802,
+      "coeff": 269330,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 148,
+      "coeff": 651248,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 2097666,
+      "coeff": -651248,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 4718594,
+      "coeff": -171029,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 2621442,
+      "coeff": 171029,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 262164,
+      "coeff": 47879,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 84,
+      "coeff": -47879,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 32788,
+      "coeff": -10310,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 532,
+      "coeff": 10310,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 8388644,
+      "coeff": -194811,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 2084,
+      "coeff": 194811,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 16777264,
+      "coeff": -521589,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 4194352,
+      "coeff": 521589,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 262288,
+      "coeff": 112419,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 208,
+      "coeff": -112419,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 262672,
+      "coeff": 338540,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 8272,
+      "coeff": -338540,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 32912,
+      "coeff": 105915,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 656,
+      "coeff": -105915,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 65680,
+      "coeff": -622909,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 8336,
+      "coeff": 622909,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 40976,
+      "coeff": -672464,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 8720,
+      "coeff": 672464,
+      "kind": "k3_diff-"
+    },
+    {
+      "mask": 8388896,
+      "coeff": -427801,
+      "kind": "k3_diff+"
+    },
+    {
+      "mask": 16672,
+      "coeff": 427801,
+      "kind": "k3_diff-"
+    }
+  ],
+  "certified_bound_frac": [
+    3943,
+    6250
+  ],
+  "certified_bound_clean": [
+    63088,
+    100000
+  ]
+}

@@ -1,0 +1,19 @@
+import S2HarmonicGFCN
+
+#print axioms S2HarmonicGFCN.cauchy_schwarz_int
+#print axioms S2HarmonicGFCN.bernoulli_int
+#print axioms S2HarmonicGFCN.second_order_bernoulli_int
+#print axioms S2HarmonicGFCN.tail_envelope_monotone
+#print axioms S2HarmonicGFCN.even_legendre_recurrence_identity
+#print axioms S2HarmonicGFCN.harmonic_gfcn_quadratic_bound
+#print axioms S2HarmonicGFCN.rays_distinct_projective
+#print axioms S2HarmonicGFCN.bases_14_exact
+#print axioms S2HarmonicGFCN.d4_preserves_angles
+#print axioms S2HarmonicGFCN.d4_group_closed
+#print axioms S2HarmonicGFCN.d425_orbit_weights_and_pair_diffs
+#print axioms S2HarmonicGFCN.d425_k3_congruence_cancellation
+#print axioms S2HarmonicGFCN.d425_infinite_tail_certified
+#print axioms S2HarmonicGFCN.m_perp_S2_record_bound
+#print axioms S2HarmonicGFCN.d425_beats_seven_elevenths
+#print axioms S2HarmonicGFCN.m_perp_S2_x15_ablation_bound
+#print axioms S2HarmonicGFCN.x15_beats_seven_elevenths
